@@ -1,0 +1,1 @@
+This is a new file created using nodejs fs moduleHi,this is a repeated content
